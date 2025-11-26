@@ -1,0 +1,12 @@
+.ghazal-item{
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font: bold;
+  color: black;
+  background-position: 3px;
+}
+.TITLE{
+  text-align: center;
+  font: bold;
+  position: absolute;
+}

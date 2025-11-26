@@ -1,0 +1,76 @@
+
+.poet-header {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    background-image: url('zafu.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    color: white;
+}
+
+.poet-img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 4px solid #e31b6d;
+    margin-right: 20px;
+    object-fit: cover;
+    
+    
+}
+
+.poet-info h1 {
+    margin: 0;
+    font-size: 40px;
+    letter-spacing: 2px;
+    color: black;
+}
+
+.bio {
+    background: rgba(0,0,0,0.6);
+    color:white ;
+    padding: 4px 12px;
+    margin-top: 8px;
+    border-radius: 8px;
+}
+.details-z{
+  background-color: rgba(0,0,0,0.6);
+  display: inline-block;
+  color: white;
+  font-weight: bold;
+  border-radius: 8px;
+}
+.works-z{
+  text-align: center;
+  font-size: 30px;
+  font-family: cursive;
+  color: #d25488 ;
+  text-decoration: underline  #e730c0 ;
+}
+.titlezaffu{
+  text-align: center;
+  color:#e31b6d ;
+  background-color: white;
+  font-size: 30px;
+  background-image: url('zafu.jpg');
+}
+  .text-h{
+    color: #e730c0;
+    font-weight: bold;
+  }
+  .ZAFARKEW{
+  font-size: 20px;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font: bold;
+  color: black;
+  
+  text-decoration: none;
+  text-align: center;
+}
+.name{
+  text-align: center;
+  font: bold;
+  margin: 40px;
+}
